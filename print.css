@@ -1,0 +1,56 @@
+@page {
+    size: A4;
+    margin: 12mm;
+}
+
+body {
+    background: #ffffff !important;
+}
+
+body::before {
+    display: none !important;
+}
+
+.resume-actions {
+    display: none !important;
+}
+
+.resume-page {
+    width: 100% !important;
+    margin: 0 !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    grid-template-columns: 30% 70% !important;
+}
+
+.resume-sidebar,
+.resume-main {
+    padding: 18px 16px !important;
+}
+
+.resume-sidebar {
+    background: #173545 !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+}
+
+.resume-highlight-grid article,
+.chip-list li {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+}
+
+.resume-highlight-grid {
+    gap: 12px !important;
+}
+
+.resume-main,
+.resume-sidebar,
+.resume-case-list article,
+.resume-highlight-grid article,
+.detail-list li,
+.chip-list li,
+.bullet-list li {
+    break-inside: avoid;
+}
