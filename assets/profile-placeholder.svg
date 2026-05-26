@@ -1,0 +1,25 @@
+<svg width="900" height="1100" viewBox="0 0 900 1100" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="900" height="1100" rx="48" fill="url(#paint0_linear)"/>
+  <circle cx="640" cy="228" r="170" fill="#1B5B68" fill-opacity="0.55"/>
+  <circle cx="214" cy="884" r="220" fill="#C1773F" fill-opacity="0.25"/>
+  <path d="M265 799C265 675.289 365.289 575 489 575C612.711 575 713 675.289 713 799V973H265V799Z" fill="#143443"/>
+  <circle cx="489" cy="396" r="188" fill="#E2AA7A"/>
+  <path d="M315 445C315 332.923 405.923 242 518 242H531C643.077 242 734 332.923 734 445V489H315V445Z" fill="#141B1F"/>
+  <path d="M321 488H733C733 600.077 642.077 691 530 691H524C411.923 691 321 600.077 321 488Z" fill="#E2AA7A"/>
+  <path d="M490 723C560.692 723 618 665.692 618 595H362C362 665.692 419.308 723 490 723Z" fill="#0F2734"/>
+  <rect x="88" y="84" width="724" height="932" rx="36" stroke="rgba(255,255,255,0.24)" stroke-width="3"/>
+  <g opacity="0.95">
+    <rect x="92" y="878" width="330" height="98" rx="20" fill="#102734"/>
+    <text x="136" y="932" fill="#F7F1E8" font-family="Space Grotesk, Arial, sans-serif" font-size="42" font-weight="700">RODRIGO ALVES</text>
+  </g>
+  <g opacity="0.92">
+    <rect x="92" y="782" width="272" height="74" rx="18" fill="#0F7C86"/>
+    <text x="136" y="829" fill="#F7F1E8" font-family="Space Grotesk, Arial, sans-serif" font-size="30" font-weight="700">PERFIL EXECUTIVO</text>
+  </g>
+  <defs>
+    <linearGradient id="paint0_linear" x1="77" y1="95" x2="819" y2="1036" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#102734"/>
+      <stop offset="1" stop-color="#1E4658"/>
+    </linearGradient>
+  </defs>
+</svg>
